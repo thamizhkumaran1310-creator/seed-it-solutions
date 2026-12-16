@@ -96,16 +96,16 @@
       "questionId": "Q0.9",
       "title": "Print Integer with Explicit Sign",
       "level": 1,
-      "category": "Math",
-      "difficulty": "Beginner",
+      "category": "General",
+      "difficulty": "Easy",
       "language": "python",
       "languages": [
         "python"
       ],
-      "folderPath": "Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign",
-      "lastSolvedAt": "2026-12-16T09:27:40.859Z"
+      "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
+      "lastSolvedAt": "2026-12-16T16:57:08.798Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T16:57:05.225Z"
+  "lastSynced": "2026-12-16T16:57:08.798Z"
 }
