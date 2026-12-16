@@ -4,7 +4,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-8%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-7-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-1-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-8%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-6-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-2-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
@@ -14,8 +14,8 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-16 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) |
 | 2026-12-16 | [Q0.5 - Read and Print Integer](./Problems/Level-1/General/Q0.5-read-and-print-integer) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.5-read-and-print-integer) |
-| 2026-12-16 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) |
 | 2026-12-16 | [Q0.8 - Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.8-read-and-print-message) |
 | 2026-12-16 | [Q0.7 - Print Float with 3 Decimals](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) |
 | 2026-12-16 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
@@ -35,7 +35,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.5 — Read and Print Integer](./Problems/Level-1/General/Q0.5-read-and-print-integer) `Easy` · python
 - [Q0.7 — Print Float with 3 Decimals](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) `Beginner` · python
 - [Q0.8 — Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) `Beginner` · python
-- [Q0.9 — Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) `Beginner` · python
+- [Q0.9 — Print Integer with Explicit Sign](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) `Easy` · python
 
 </details>
 
