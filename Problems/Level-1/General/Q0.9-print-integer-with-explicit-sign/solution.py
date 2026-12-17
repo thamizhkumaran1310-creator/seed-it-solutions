@@ -4,7 +4,7 @@ Category: General
 Difficulty: Easy
 Level: Level 1
 Platform: SEED-IT Platform (https://seedit.site)
-Date Solved: 2026-12-16
+Date Solved: 2026-12-17
 Language: python
 """
 
@@ -15,6 +15,7 @@ from typing import *
 import sys
 
 def main():
+    # Write your solution here
     n=int(input())
     print(f"{n:+d}")
     pass
