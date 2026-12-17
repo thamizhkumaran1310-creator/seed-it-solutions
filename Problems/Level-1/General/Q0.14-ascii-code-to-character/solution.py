@@ -15,6 +15,7 @@ from typing import *
 import sys
 
 def main():
+    # Write your solution here
     n=int(input())
     print(chr(n))
     pass
