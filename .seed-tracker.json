@@ -104,8 +104,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign",
       "lastSolvedAt": "2026-12-16T16:57:08.798Z"
+    },
+    "Q0.10": {
+      "questionId": "Q0.10",
+      "title": "Check Odd or Even Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.10-check-odd-or-even-number",
+      "lastSolvedAt": "2026-12-17T14:09:40.235Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T14:09:31.779Z"
+  "lastSynced": "2026-12-17T14:09:40.236Z"
 }
