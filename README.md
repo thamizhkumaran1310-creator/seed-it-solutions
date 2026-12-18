@@ -4,23 +4,24 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-24%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-8-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-16-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-25%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-9-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-16-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 24 | General, Math |
+| **Level 1** | 25 | General, Math |
 
 ### Languages Breakdown
 
 - **PYTHON**: 21 solutions
-- **PYTHON3**: 4 solutions
+- **PYTHON3**: 5 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.27 - Scan Letters Only](./Problems/Level-1/Math/Q0.27-scan-letters-only) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.27-scan-letters-only) |
 | 2026-12-18 | [Q0.26 - Scan String Until Lowercase Letter](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) |
 | 2026-12-18 | [Q0.25 - Scan String and Calculate Length](./Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length) |
 | 2026-12-18 | [Q0.24 - Maximum of Two Numbers using Ternary](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) |
@@ -49,7 +50,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (24 Problems)</b></summary>
+<summary><b>Level 1 (25 Problems)</b></summary>
 
 #### General (16)
 
@@ -70,7 +71,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.22 - Print Float in Scientific Notation](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) — `Easy` (python)
 - [Q0.23 - Size of Integer in Bytes](./Problems/Level-1/General/Q0.23-size-of-integer-in-bytes) — `Easy` (python)
 
-#### Math (8)
+#### Math (9)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (python)
 - [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) — `Beginner` (python)
@@ -80,6 +81,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.24 - Maximum of Two Numbers using Ternary](./Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary) — `Beginner` (python3)
 - [Q0.25 - Scan String and Calculate Length](./Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length) — `Beginner` (python3)
 - [Q0.26 - Scan String Until Lowercase Letter](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) — `Beginner` (python3)
+- [Q0.27 - Scan Letters Only](./Problems/Level-1/Math/Q0.27-scan-letters-only) — `Beginner` (python3)
 
 </details>
 
