@@ -1,5 +1,6 @@
 {
-  "version": 1,
+  "version": "2.0.0",
+  "lastSynced": "2026-12-18T03:57:59.971Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -108,15 +109,22 @@
     "Q0.10": {
       "questionId": "Q0.10",
       "title": "Check Odd or Even Number",
+      "slug": "basic-level-0-datatypes-10",
+      "category": "Math",
+      "difficulty": "Beginner",
       "level": 1,
-      "category": "General",
-      "difficulty": "Easy",
-      "language": "python",
-      "languages": [
-        "python"
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.10-check-odd-or-even-number",
-      "lastSolvedAt": "2026-12-17T14:09:40.235Z"
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.10-check-odd-or-even-number",
+      "languages": [
+        "python",
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T03:57:59.971Z"
     },
     "Q0.11": {
       "questionId": "Q0.11",
@@ -262,6 +270,5 @@
       "lastSolvedAt": "2026-12-18T03:57:45.528Z"
     }
   },
-  "projects": [],
-  "lastSynced": "2026-12-18T03:57:45.528Z"
+  "projects": []
 }
