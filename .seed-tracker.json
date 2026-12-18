@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T08:42:15.703Z",
+  "lastSynced": "2026-12-18T08:47:14.990Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -300,6 +300,25 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-18T08:42:15.703Z"
+    },
+    "Q0.25": {
+      "questionId": "Q0.25",
+      "title": "Scan String and Calculate Length",
+      "slug": "basic-level-1-datatypes-5",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.25-scan-string-and-calculate-length",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T08:47:14.990Z"
     }
   },
   "projects": []
