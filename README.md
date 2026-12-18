@@ -4,23 +4,24 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-29%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-13-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-16-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-30%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-14-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-16-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 29 | General, Math |
+| **Level 1** | 30 | General, Math |
 
 ### Languages Breakdown
 
 - **PYTHON**: 21 solutions
-- **PYTHON3**: 9 solutions
+- **PYTHON3**: 10 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.33 - Check if Two Numbers are Equal](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) |
 | 2026-12-18 | [Q0.32 - Odd or Even Parity Check](./Problems/Level-1/Math/Q0.32-odd-or-even-parity-check) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.32-odd-or-even-parity-check) |
 | 2026-12-18 | [Q0.30 - Sort Four Integers](./Problems/Level-1/Math/Q0.30-sort-four-integers) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.30-sort-four-integers) |
 | 2026-12-18 | [Q0.29 - Sort Three Integers](./Problems/Level-1/Math/Q0.29-sort-three-integers) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.29-sort-three-integers) |
@@ -45,12 +46,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-17 | [Q0.11 - Sum of Two Integers](./Problems/Level-1/General/Q0.11-sum-of-two-integers) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.11-sum-of-two-integers) |
 | 2026-12-17 | [Q0.7 - Print Float with 3 Decimals](./Problems/Level-1/General/Q0.7-print-float-with-3-decimals) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.7-print-float-with-3-decimals) |
 | 2026-12-17 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/General/Q0.3-print-percent-symbols) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.3-print-percent-symbols) |
-| 2026-12-17 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (29 Problems)</b></summary>
+<summary><b>Level 1 (30 Problems)</b></summary>
 
 #### General (16)
 
@@ -71,7 +71,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.22 - Print Float in Scientific Notation](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) — `Easy` (python)
 - [Q0.23 - Size of Integer in Bytes](./Problems/Level-1/General/Q0.23-size-of-integer-in-bytes) — `Easy` (python)
 
-#### Math (13)
+#### Math (14)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (python)
 - [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) — `Beginner` (python)
@@ -86,6 +86,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.29 - Sort Three Integers](./Problems/Level-1/Math/Q0.29-sort-three-integers) — `Beginner` (python3)
 - [Q0.30 - Sort Four Integers](./Problems/Level-1/Math/Q0.30-sort-four-integers) — `Beginner` (python3)
 - [Q0.32 - Odd or Even Parity Check](./Problems/Level-1/Math/Q0.32-odd-or-even-parity-check) — `Beginner` (python3)
+- [Q0.33 - Check if Two Numbers are Equal](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) — `Beginner` (python3)
 
 </details>
 
