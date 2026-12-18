@@ -1,6 +1,5 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T03:57:59.971Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -268,7 +267,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.23-size-of-integer-in-bytes",
       "lastSolvedAt": "2026-12-18T03:57:45.528Z"
+    },
+    "Q0.19": {
+      "questionId": "Q0.19",
+      "title": "Print Single Percent Sign",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.19-print-single-percent-sign",
+      "lastSolvedAt": "2026-12-18T04:00:31.631Z"
     }
   },
-  "projects": []
+  "projects": [],
+  "lastSynced": "2026-12-18T04:00:31.631Z"
 }
