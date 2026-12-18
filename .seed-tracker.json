@@ -1,5 +1,6 @@
 {
   "version": "2.0.0",
+  "lastSynced": "2026-12-18T08:42:15.703Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -280,8 +281,26 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.19-print-single-percent-sign",
       "lastSolvedAt": "2026-12-18T04:00:31.631Z"
+    },
+    "Q0.24": {
+      "questionId": "Q0.24",
+      "title": "Maximum of Two Numbers using Ternary",
+      "slug": "basic-level-1-datatypes-4",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T08:42:15.703Z"
     }
   },
-  "projects": [],
-  "lastSynced": "2026-12-18T04:00:31.631Z"
+  "projects": []
 }
