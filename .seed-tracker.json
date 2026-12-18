@@ -247,8 +247,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.22-print-float-in-scientific-notation",
       "lastSolvedAt": "2026-12-18T03:57:36.506Z"
+    },
+    "Q0.23": {
+      "questionId": "Q0.23",
+      "title": "Size of Integer in Bytes",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.23-size-of-integer-in-bytes",
+      "lastSolvedAt": "2026-12-18T03:57:45.528Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T03:57:36.506Z"
+  "lastSynced": "2026-12-18T03:57:45.528Z"
 }
