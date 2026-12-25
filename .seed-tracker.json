@@ -1,6 +1,5 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T09:55:17.393Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -471,7 +470,21 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-18T09:55:17.393Z"
+    },
+    "Q0.268": {
+      "questionId": "Q0.268",
+      "title": "Swap First and Last Words in Sentence",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence",
+      "lastSolvedAt": "2026-12-25T11:27:03.788Z"
     }
   },
-  "projects": []
+  "projects": [],
+  "lastSynced": "2026-12-25T11:27:03.788Z"
 }
